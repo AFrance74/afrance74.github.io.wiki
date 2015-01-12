@@ -1,5 +1,8 @@
 # Amoreena Joy France
 
+## Contact 
+* Email
+* Phone
 
 ## My Bio
 
@@ -14,3 +17,4 @@ Short description of yourself, major, and why this major.
 
 * Experience A
 * Experience B
+
